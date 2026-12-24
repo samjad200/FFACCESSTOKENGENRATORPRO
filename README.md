@@ -20,8 +20,8 @@ The **Free Fire Access Token Generator Tool** is a lightweight and efficient uti
 ## 🌐 Live Access
 
 ### 🔗 Website (Main Tool)
-- https://bio.ffofficial.shop/ *(Premium)*  
-- https://bio.ffofficial.shop/  
+- https://fftools-in.onrender.com/ *(Premium)*  
+- https://fftools-in.onrender.com/  
 
 ### 🤖 Telegram Bot
 - Username: **@Sam_GMR_BIO_BOT**  
